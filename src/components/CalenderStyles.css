@@ -1,0 +1,37 @@
+/* CalenderStyles.css */
+
+/* Predicted/Logged Period */
+.rdp-day.calendar-predicted-period {
+    background-color: var(--color-accent-info, #70A2E1); 
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+}
+.rdp-day.calendar-predicted-period:hover {
+    background-color: var(--color-dark-blue, #3658D3);
+}
+
+/* Fertile Window */
+.rdp-day.calendar-fertile-window {
+    background-color: var(--color-accent-sage, #a3b18a); /* Assuming sage is green-ish, replace with true variable if needed via tailwind */
+    background-color: #d1e7dd;
+    color: #1a5e3a;
+    border-radius: 50%;
+}
+
+/* Ovulation */
+.rdp-day.calendar-ovulation {
+    background-color: var(--color-accent-lightpink, #ffb6c1); /* Assuming lightpink */
+    color: #900020;
+    font-weight: bold;
+    border-radius: 50%;
+    outline: 2px solid #ff69b4;
+}
+
+/* Next Predicted Period Start */
+.rdp-day.calendar-next-period {
+    border: 3px dashed var(--color-accent-info, #70A2E1);
+    color: var(--color-accent-info, #70A2E1);
+    font-weight: bold;
+    border-radius: 50%;
+}
