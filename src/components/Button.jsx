@@ -1,4 +1,4 @@
-export default function Button({ text ="LEARN MORE" , className, onClick, type = "button" }) {
+export default function Button({ text = "LEARN MORE", className, onClick, type = "button" }) {
   return (
     <button
       type={type}
@@ -14,7 +14,7 @@ export default function Button({ text ="LEARN MORE" , className, onClick, type =
         active:shadow-[1px_2px_0px_#2d0a1e] active:translate-y-1 active:translate-x-0.5
         ${className}
       `}
-    >  
+    >
       {text}
     </button>
   );

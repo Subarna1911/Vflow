@@ -4,9 +4,10 @@ import StackCard from '../components/StackCard';
 import MiniButton from '../components/MiniButton';
 
 
+
 export default function Hero() {
   return (
-    <div className="py-8 md:py-20">
+    <div className="py-8 md:py-5">
       <Container>
         <div className="relative flex flex-col items-center">
           <StackCard className="bg-primary-soft absolute top-0 z-0 w-full" />
@@ -21,9 +22,12 @@ export default function Hero() {
           
             </div>
 
+      
+
           </StackCard>
 
         </div>
+       
       </Container>
     </div>
 

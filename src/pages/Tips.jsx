@@ -3,7 +3,10 @@ import {tipsData}from '../constant/data.js';
 import TipsCard from '../components/TipsCard';
 import Container from '../components/Container';
 
+
 export default function Tips() {
+  
+
   return (
     <div className="py-10 md:py-24">
       <Container>
@@ -13,7 +16,6 @@ export default function Tips() {
           return  <TipsCard key={tips.id} tips={tips}/>
         })
       }
-    
     </div>
     </Container>
     </div>
